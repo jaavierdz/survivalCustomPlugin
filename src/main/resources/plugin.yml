@@ -2,3 +2,24 @@ name: survival
 version: '1.0-SNAPSHOT'
 main: me.javierdz.survival.Survival
 api-version: '1.21'
+author: 'Javier Rodriguez'
+description: 'Survival utility commands and features'
+
+commands:
+  ayuda:
+    description: 'Mostrar ayuda'
+    usage: '/ayuda'
+    aliases: [helpes]
+    permission-message: '&cNo tienes permiso para usar /ayuda'
+  s:
+    description: 'Teletransporta a todos los jugadores hacia ti'
+    usage: '/s'
+    aliases: [tpallhere, summonall]
+    permission-message: '&cNo tienes permiso para usar /s'
+
+permissions:
+  survival.ayuda:
+    description: 'Permite usar /ayuda'
+    default: true
+  survival.s:
+    description: 'Permite teletransportar a todos los jugadores hacia ti'
